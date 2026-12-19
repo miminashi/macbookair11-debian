@@ -1,0 +1,120 @@
+2026-12-20T00:57:37+09:00 usb 1-1: new high-speed USB device number 43 using xhci_hcd
+2026-12-20T00:57:37+09:00 usb 1-1: New USB device found, idVendor=05ac, idProduct=12a8, bcdDevice=14.06
+2026-12-20T00:57:37+09:00 usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2026-12-20T00:57:37+09:00 usb 1-1: Product: iPhone
+2026-12-20T00:57:37+09:00 usb 1-1: Manufacturer: Apple Inc.
+2026-12-20T00:57:37+09:00 usb 1-1: SerialNumber: 00008110001A19D81A8A601E
+2026-12-20T00:57:37+09:00 [00:57:37.996][3] usbmuxd v1.1.1 starting up
+2026-12-20T00:57:37+09:00 [00:57:37.998][3] Successfully dropped privileges to 'usbmux'
+2026-12-20T00:57:37+09:00 [00:57:37.998][3] Using libusb 1.0.28
+2026-12-20T00:57:38+09:00 libusb: warning [op_get_configuration] device unconfigured
+2026-12-20T00:57:38+09:00 libusb: error [op_get_active_config_descriptor] device unconfigured
+2026-12-20T00:57:38+09:00 [00:57:38.002][3] Could not get old configuration descriptor for device 1-43: LIBUSB_ERROR_NOT_FOUND
+2026-12-20T00:57:38+09:00 [00:57:38.014][3] Initialization complete
+2026-12-20T00:57:38+09:00 [00:57:38.014][3] Enabled exit on SIGUSR1 if no devices are attached. Start a new instance with "--exit" to trigger.
+2026-12-20T00:57:38+09:00 ipheth 1-1:4.2: ipheth_enable_ncm: usb_control_msg: 0
+2026-12-20T00:57:38+09:00 ipheth 1-1:4.2: Apple iPhone USB Ethernet device attached
+2026-12-20T00:57:38+09:00 [00:57:38.014][3] Connecting to new device on location 0x1002b as ID 1
+2026-12-20T00:57:38+09:00 [00:57:38.015][3] Connected to v2.0 device 1 on location 0x1002b with serial number 00008110-001A19D81A8A601E
+2026-12-20T00:57:38+09:00 ipheth 1-1:4.2 enxce6023bad528: renamed from eth0
+2026-12-20T00:58:03+09:00 apple-mfi-fastcharge 1-1: USB disconnect, device number 43
+2026-12-20T00:58:03+09:00 ipheth 1-1:4.2: Apple iPhone USB Ethernet now disconnected
+2026-12-20T00:58:03+09:00 [00:58:03.843][3] Removed device 1 on location 0x1002b
+2026-12-20T00:58:03+09:00 [00:58:03.869][3] usbmuxd shutting down
+2026-12-20T00:58:03+09:00 [00:58:03.970][3] Shutdown complete
+2026-12-20T00:58:06+09:00 usb 1-1: new high-speed USB device number 44 using xhci_hcd
+2026-12-20T00:58:06+09:00 usb 1-1: New USB device found, idVendor=05ac, idProduct=12a8, bcdDevice=14.06
+2026-12-20T00:58:06+09:00 usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2026-12-20T00:58:06+09:00 usb 1-1: Product: iPhone
+2026-12-20T00:58:06+09:00 usb 1-1: Manufacturer: Apple Inc.
+2026-12-20T00:58:06+09:00 usb 1-1: SerialNumber: 00008110001A19D81A8A601E
+2026-12-20T00:58:06+09:00 [00:58:06.916][3] usbmuxd v1.1.1 starting up
+2026-12-20T00:58:06+09:00 [00:58:06.918][3] Successfully dropped privileges to 'usbmux'
+2026-12-20T00:58:06+09:00 [00:58:06.918][3] Using libusb 1.0.28
+2026-12-20T00:58:06+09:00 libusb: warning [op_get_configuration] device unconfigured
+2026-12-20T00:58:06+09:00 libusb: error [op_get_active_config_descriptor] device unconfigured
+2026-12-20T00:58:06+09:00 [00:58:06.923][3] Could not get old configuration descriptor for device 1-44: LIBUSB_ERROR_NOT_FOUND
+2026-12-20T00:58:06+09:00 [00:58:06.929][3] Initialization complete
+2026-12-20T00:58:06+09:00 [00:58:06.929][3] Enabled exit on SIGUSR1 if no devices are attached. Start a new instance with "--exit" to trigger.
+2026-12-20T00:58:06+09:00 [00:58:06.930][3] Connecting to new device on location 0x1002c as ID 1
+2026-12-20T00:58:06+09:00 ipheth 1-1:4.2: ipheth_enable_ncm: usb_control_msg: 0
+2026-12-20T00:58:06+09:00 ipheth 1-1:4.2: Apple iPhone USB Ethernet device attached
+2026-12-20T00:58:06+09:00 [00:58:06.930][3] Connected to v2.0 device 1 on location 0x1002c with serial number 00008110-001A19D81A8A601E
+2026-12-20T00:58:06+09:00 ipheth 1-1:4.2 enxce6023bad528: renamed from eth0
+2026-12-20T00:58:12+09:00 apple-mfi-fastcharge 1-1: USB disconnect, device number 44
+2026-12-20T00:58:12+09:00 [00:58:12.387][3] Removed device 1 on location 0x1002c
+2026-12-20T00:58:12+09:00 ipheth 1-1:4.2: Apple iPhone USB Ethernet now disconnected
+2026-12-20T00:58:12+09:00 [00:58:12.416][3] usbmuxd shutting down
+2026-12-20T00:58:12+09:00 [00:58:12.517][3] Shutdown complete
+2026-12-20T00:58:14+09:00 usb 1-1: new high-speed USB device number 45 using xhci_hcd
+2026-12-20T00:58:14+09:00 usb 1-1: New USB device found, idVendor=05ac, idProduct=12a8, bcdDevice=14.06
+2026-12-20T00:58:14+09:00 usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2026-12-20T00:58:14+09:00 usb 1-1: Product: iPhone
+2026-12-20T00:58:14+09:00 usb 1-1: Manufacturer: Apple Inc.
+2026-12-20T00:58:14+09:00 usb 1-1: SerialNumber: 00008110001A19D81A8A601E
+2026-12-20T00:58:14+09:00 [00:58:14.937][3] usbmuxd v1.1.1 starting up
+2026-12-20T00:58:14+09:00 [00:58:14.939][3] Successfully dropped privileges to 'usbmux'
+2026-12-20T00:58:14+09:00 [00:58:14.940][3] Using libusb 1.0.28
+2026-12-20T00:58:14+09:00 libusb: warning [op_get_configuration] device unconfigured
+2026-12-20T00:58:14+09:00 libusb: error [op_get_active_config_descriptor] device unconfigured
+2026-12-20T00:58:14+09:00 [00:58:14.947][3] Could not get old configuration descriptor for device 1-45: LIBUSB_ERROR_NOT_FOUND
+2026-12-20T00:58:14+09:00 ipheth 1-1:4.2: ipheth_enable_ncm: usb_control_msg: 0
+2026-12-20T00:58:14+09:00 ipheth 1-1:4.2: Apple iPhone USB Ethernet device attached
+2026-12-20T00:58:14+09:00 [00:58:14.958][3] Initialization complete
+2026-12-20T00:58:14+09:00 [00:58:14.958][3] Enabled exit on SIGUSR1 if no devices are attached. Start a new instance with "--exit" to trigger.
+2026-12-20T00:58:14+09:00 [00:58:14.960][3] Connecting to new device on location 0x1002d as ID 1
+2026-12-20T00:58:14+09:00 [00:58:14.960][3] Connected to v2.0 device 1 on location 0x1002d with serial number 00008110-001A19D81A8A601E
+2026-12-20T00:58:14+09:00 ipheth 1-1:4.2 enxce6023bad528: renamed from eth0
+2026-12-20T00:58:19+09:00 apple-mfi-fastcharge 1-1: USB disconnect, device number 45
+2026-12-20T00:58:19+09:00 [00:58:19.619][3] Removed device 1 on location 0x1002d
+2026-12-20T00:58:19+09:00 ipheth 1-1:4.2: Apple iPhone USB Ethernet now disconnected
+2026-12-20T00:58:19+09:00 [00:58:19.642][3] usbmuxd shutting down
+2026-12-20T00:58:19+09:00 [00:58:19.744][3] Shutdown complete
+2026-12-20T00:58:23+09:00 usb 1-1: new high-speed USB device number 46 using xhci_hcd
+2026-12-20T00:58:23+09:00 usb 1-1: New USB device found, idVendor=05ac, idProduct=12a8, bcdDevice=14.06
+2026-12-20T00:58:23+09:00 usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2026-12-20T00:58:23+09:00 usb 1-1: Product: iPhone
+2026-12-20T00:58:23+09:00 usb 1-1: Manufacturer: Apple Inc.
+2026-12-20T00:58:23+09:00 usb 1-1: SerialNumber: 00008110001A19D81A8A601E
+2026-12-20T00:58:23+09:00 [00:58:23.496][3] usbmuxd v1.1.1 starting up
+2026-12-20T00:58:23+09:00 [00:58:23.498][3] Successfully dropped privileges to 'usbmux'
+2026-12-20T00:58:23+09:00 [00:58:23.498][3] Using libusb 1.0.28
+2026-12-20T00:58:23+09:00 libusb: warning [op_get_configuration] device unconfigured
+2026-12-20T00:58:23+09:00 libusb: error [op_get_active_config_descriptor] device unconfigured
+2026-12-20T00:58:23+09:00 [00:58:23.506][3] Could not get old configuration descriptor for device 1-46: LIBUSB_ERROR_NOT_FOUND
+2026-12-20T00:58:23+09:00 [00:58:23.515][3] Initialization complete
+2026-12-20T00:58:23+09:00 [00:58:23.515][3] Enabled exit on SIGUSR1 if no devices are attached. Start a new instance with "--exit" to trigger.
+2026-12-20T00:58:23+09:00 ipheth 1-1:4.2: ipheth_enable_ncm: usb_control_msg: 0
+2026-12-20T00:58:23+09:00 ipheth 1-1:4.2: Apple iPhone USB Ethernet device attached
+2026-12-20T00:58:23+09:00 [00:58:23.520][3] Connecting to new device on location 0x1002e as ID 1
+2026-12-20T00:58:23+09:00 [00:58:23.525][3] Connected to v2.0 device 1 on location 0x1002e with serial number 00008110-001A19D81A8A601E
+2026-12-20T00:58:23+09:00 ipheth 1-1:4.2 enxce6023bad528: renamed from eth0
+2026-12-20T00:58:25+09:00 apple-mfi-fastcharge 1-1: USB disconnect, device number 46
+2026-12-20T00:58:25+09:00 [00:58:25.742][3] Removed device 1 on location 0x1002e
+2026-12-20T00:58:25+09:00 ipheth 1-1:4.2: Apple iPhone USB Ethernet now disconnected
+2026-12-20T00:58:25+09:00 [00:58:25.759][3] usbmuxd shutting down
+2026-12-20T00:58:25+09:00 [00:58:25.861][3] Shutdown complete
+2026-12-20T00:58:26+09:00 usb 1-1: new high-speed USB device number 47 using xhci_hcd
+2026-12-20T00:58:26+09:00 usb 1-1: New USB device found, idVendor=05ac, idProduct=12a8, bcdDevice=14.06
+2026-12-20T00:58:26+09:00 usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2026-12-20T00:58:26+09:00 usb 1-1: Product: iPhone
+2026-12-20T00:58:26+09:00 usb 1-1: Manufacturer: Apple Inc.
+2026-12-20T00:58:26+09:00 usb 1-1: SerialNumber: 00008110001A19D81A8A601E
+2026-12-20T00:58:26+09:00 [00:58:26.237][3] usbmuxd v1.1.1 starting up
+2026-12-20T00:58:26+09:00 [00:58:26.238][3] Successfully dropped privileges to 'usbmux'
+2026-12-20T00:58:26+09:00 [00:58:26.238][3] Using libusb 1.0.28
+2026-12-20T00:58:26+09:00 libusb: warning [op_get_configuration] device unconfigured
+2026-12-20T00:58:26+09:00 libusb: error [op_get_active_config_descriptor] device unconfigured
+2026-12-20T00:58:26+09:00 [00:58:26.246][3] Could not get old configuration descriptor for device 1-47: LIBUSB_ERROR_NOT_FOUND
+2026-12-20T00:58:26+09:00 [00:58:26.255][3] Initialization complete
+2026-12-20T00:58:26+09:00 [00:58:26.255][3] Enabled exit on SIGUSR1 if no devices are attached. Start a new instance with "--exit" to trigger.
+2026-12-20T00:58:26+09:00 [00:58:26.256][3] Connecting to new device on location 0x1002f as ID 1
+2026-12-20T00:58:26+09:00 [00:58:26.256][3] Connected to v2.0 device 1 on location 0x1002f with serial number 00008110-001A19D81A8A601E
+2026-12-20T00:58:26+09:00 ipheth 1-1:4.2: ipheth_enable_ncm: usb_control_msg: 0
+2026-12-20T00:58:26+09:00 ipheth 1-1:4.2: Apple iPhone USB Ethernet device attached
+2026-12-20T00:58:26+09:00 ipheth 1-1:4.2 enxce6023bad528: renamed from eth0
+2026-12-20T00:58:28+09:00 apple-mfi-fastcharge 1-1: USB disconnect, device number 47
+2026-12-20T00:58:28+09:00 [00:58:28.058][3] Removed device 1 on location 0x1002f
+2026-12-20T00:58:28+09:00 ipheth 1-1:4.2: Apple iPhone USB Ethernet now disconnected
+2026-12-20T00:58:28+09:00 [00:58:28.081][3] usbmuxd shutting down
+2026-12-20T00:58:28+09:00 [00:58:28.182][3] Shutdown complete

@@ -1,0 +1,39 @@
+2026-12-19T23:05:46+09:00 usb 1-2: new high-speed USB device number 42 using xhci_hcd
+2026-12-19T23:05:46+09:00 usb 1-2: New USB device found, idVendor=05ac, idProduct=12a8, bcdDevice=14.06
+2026-12-19T23:05:46+09:00 usb 1-2: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2026-12-19T23:05:46+09:00 usb 1-2: Product: iPhone
+2026-12-19T23:05:46+09:00 usb 1-2: Manufacturer: Apple Inc.
+2026-12-19T23:05:46+09:00 usb 1-2: SerialNumber: 00008110001A19D81A8A601E
+2026-12-19T23:05:46+09:00 ipheth 1-2:4.2: ipheth_enable_ncm: usb_control_msg: 0
+2026-12-19T23:05:46+09:00 ipheth 1-2:4.2: Apple iPhone USB Ethernet device attached
+2026-12-19T23:05:46+09:00 device (eth0): interface index 96 renamed iface from 'eth0' to 'enxce6023bad528'
+2026-12-19T23:05:46+09:00 ipheth 1-2:4.2 enxce6023bad528: renamed from eth0
+2026-12-19T23:05:46+09:00 device (enxce6023bad528): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+2026-12-19T23:05:48+09:00 device (enxce6023bad528): carrier: link connected
+2026-12-19T23:05:48+09:00 device (enxce6023bad528): state change: unavailable -> disconnected (reason 'carrier-changed', managed-type: 'full')
+2026-12-19T23:05:48+09:00 device (enxce6023bad528): Activation: starting connection 'Wired connection 1' (7fc27eff-fca0-4e6c-a13d-71e1ad7c32ee)
+2026-12-19T23:05:48+09:00 device (enxce6023bad528): state change: disconnected -> prepare (reason 'none', managed-type: 'full')
+2026-12-19T23:05:48+09:00 device (enxce6023bad528): state change: prepare -> config (reason 'none', managed-type: 'full')
+2026-12-19T23:05:48+09:00 device (enxce6023bad528): state change: config -> ip-config (reason 'none', managed-type: 'full')
+2026-12-19T23:05:48+09:00 dhcp4 (enxce6023bad528): activation: beginning transaction (timeout in 45 seconds)
+2026-12-19T23:05:48+09:00 macbookair2015 avahi-daemon[757]: Joining mDNS multicast group on interface enxce6023bad528.IPv6 with address fe80::cc60:23ff:feba:d528.
+2026-12-19T23:05:48+09:00 macbookair2015 avahi-daemon[757]: New relevant interface enxce6023bad528.IPv6 for mDNS.
+2026-12-19T23:05:48+09:00 macbookair2015 avahi-daemon[757]: Registering new address record for fe80::cc60:23ff:feba:d528 on enxce6023bad528.*.
+2026-12-19T23:05:48+09:00 dhcp4 (enxce6023bad528): state changed new lease, address=172.20.10.5, acd pending
+2026-12-19T23:05:48+09:00 dhcp4 (enxce6023bad528): state changed new lease, address=172.20.10.5
+2026-12-19T23:05:48+09:00 macbookair2015 avahi-daemon[757]: Joining mDNS multicast group on interface enxce6023bad528.IPv4 with address 172.20.10.5.
+2026-12-19T23:05:48+09:00 policy: set 'Wired connection 1' (enxce6023bad528) as default for IPv4 routing and DNS
+2026-12-19T23:05:48+09:00 macbookair2015 avahi-daemon[757]: New relevant interface enxce6023bad528.IPv4 for mDNS.
+2026-12-19T23:05:48+09:00 macbookair2015 avahi-daemon[757]: Registering new address record for 172.20.10.5 on enxce6023bad528.IPv4.
+2026-12-19T23:05:48+09:00 device (enxce6023bad528): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+2026-12-19T23:05:48+09:00 device (enxce6023bad528): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+2026-12-19T23:05:48+09:00 device (enxce6023bad528): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+2026-12-19T23:05:48+09:00 device (enxce6023bad528): Activation: successful, device activated.
+2026-12-19T23:05:49+09:00 dhcp6 (enxce6023bad528): activation: beginning transaction (timeout in 45 seconds)
+2026-12-19T23:05:49+09:00 policy: set 'Wired connection 1' (enxce6023bad528) as default for IPv6 routing and DNS
+2026-12-19T23:05:49+09:00 macbookair2015 avahi-daemon[757]: Leaving mDNS multicast group on interface enxce6023bad528.IPv6 with address fe80::cc60:23ff:feba:d528.
+2026-12-19T23:05:49+09:00 macbookair2015 avahi-daemon[757]: Joining mDNS multicast group on interface enxce6023bad528.IPv6 with address 2001:240:247b:eae8:cc60:23ff:feba:d528.
+2026-12-19T23:05:49+09:00 macbookair2015 avahi-daemon[757]: Registering new address record for 2001:240:247b:eae8:cc60:23ff:feba:d528 on enxce6023bad528.*.
+2026-12-19T23:05:49+09:00 macbookair2015 avahi-daemon[757]: Withdrawing address record for fe80::cc60:23ff:feba:d528 on enxce6023bad528.
+2026-12-19T23:05:49+09:00 dhcp6 (enxce6023bad528): state changed new lease
+2026-12-19T23:05:50+09:00 macbookair2015 avahi-daemon[757]: Registering new address record for 2001:240:247b:eae8:f48:b83d:e3ed:2784 on enxce6023bad528.*.

@@ -1,0 +1,61 @@
+#!/bin/sh
+# teth-monitor: iPhone USB テザリングの接続サイクルを 1 行ずつ記録する。
+# 2026-12-20 新設 (report <ts>_iphone_usb_tethering_intermittent)。
+#
+# 背景: テザリングが始まらないことがある。切り分けの結果、ケーブル・ポート・カーネル・
+# 低電力モードはいずれも原因ではなく、ラップトップの再起動で直った (稼働 51 日/スリープ 47 回で
+# 20 連続失敗 → 再起動後 20/21 成功)。ただし再現条件が未確定のため、次の再発時に
+# 原因を一発で特定できるよう、文脈 (稼働時間・スリープ回数・両方のバッテリ) ごと記録する。
+#
+# 判定: ipheth が netdev を作ってから carrier が上がれば OK、上がらないまま消えたら NG。
+# NG が続く = 端末がテザリングを出していない状態。対処は「ラップトップを再起動」。
+# 可逆: systemctl disable --now teth-monitor.service && rm このファイルと unit。
+LOG=/var/log/teth-monitor.log
+IPH=/var/lib/upower/history-charge-iMiminashiSE-00008110-001A19D81A8A601E.dat
+WLLOG=/var/log/wl-unload.log
+
+# スリープ回数は「今回の boot 以降」で数える。サービスが再起動しても値が狂わないよう、
+# 起動時刻との比較で数える (wl-unload.log は boot をまたいで積もるため、単純な差分は不可)。
+BOOT=$(date -d "$(uptime -s)" +%FT%T%z)
+echo "$(TZ=Asia/Tokyo date +%FT%T%z) monitor 開始 (boot: $BOOT)" >> "$LOG"
+
+ctx() {
+    up=$(awk '{d=$1/86400; if (d<1) printf "%.1fh", $1/3600; else printf "%.1fd", d}' /proc/uptime)
+    sp=$(awk -v b="$BOOT" '/wl unloaded/ && $1 >= b' "$WLLOG" 2>/dev/null | wc -l)
+    ac=$(cat /sys/class/power_supply/AD*/online 2>/dev/null | head -1)
+    lb=$(cat /sys/class/power_supply/BAT0/capacity 2>/dev/null)
+    # iPhone の残量は upower の履歴の最終値 = ライブの読み取りではない (参考値)
+    ib=$(awk '$2>0 {v=$2; s=$3} END {printf "%d%%/%s", v, s}' "$IPH" 2>/dev/null)
+    echo "uptime=$up suspends=$sp ac=$ac laptop=${lb}% iphone=$ib"
+}
+
+while :; do
+    I=""
+    while [ -z "$I" ]; do
+        I=$(ls /sys/class/net 2>/dev/null | grep '^enx' | head -1)
+        [ -z "$I" ] && sleep 1
+    done
+    t0=$(date +%s.%N)
+    intf=$(basename "$(readlink -f /sys/class/net/$I/device 2>/dev/null)" 2>/dev/null)
+    port=${intf%%:*}
+    speed=$(cat "/sys/bus/usb/devices/$port/speed" 2>/dev/null)
+    tcar=""; rx=0
+    while [ -e "/sys/class/net/$I" ]; do
+        [ -z "$tcar" ] && [ "$(cat /sys/class/net/$I/carrier 2>/dev/null)" = "1" ] &&
+            tcar=$(echo "$(date +%s.%N) $t0" | awk '{printf "%.1f", $1-$2}')
+        r=$(cat "/sys/class/net/$I/statistics/rx_packets" 2>/dev/null)
+        [ -n "$r" ] && rx=$r
+        sleep 0.2
+    done
+    dur=$(echo "$(date +%s.%N) $t0" | awk '{printf "%.0f", $1-$2}')
+    ts=$(TZ=Asia/Tokyo date +%FT%T%z)
+    if [ -n "$tcar" ]; then
+        echo "$ts OK  port=$port $speed carrier=${tcar}s 継続=${dur}s rx=$rx $(ctx)" >> "$LOG"
+    else
+        echo "$ts NG  port=$port $speed carrier=なし ${dur}s で切断 rx=$rx $(ctx)" >> "$LOG"
+    fi
+    # 肥大防止 (直近 2000 行を保持)
+    if [ "$(wc -l < "$LOG")" -gt 2200 ]; then
+        tail -2000 "$LOG" > "$LOG.tmp" && mv "$LOG.tmp" "$LOG"
+    fi
+done
